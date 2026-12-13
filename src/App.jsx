@@ -7,7 +7,7 @@ import viteLogo from './assets/vite.svg'
 function App() {
     const [count, setCount] = useState(0);
     const incclick = ()=>{
-        if(count<=10){
+        if(count<=11){
             setCount(count+1);
         }
     }
