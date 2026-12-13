@@ -19,7 +19,7 @@ function App() {
     }
     return(
       <>
-
+         <h1 className = 'bg-green-400'>TailwindCSS</h1>
          <h3>{count}</h3>
          <button onClick={incclick}>increase</button>
           <br />
